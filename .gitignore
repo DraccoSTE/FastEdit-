@@ -1,0 +1,62 @@
+# ─── Datasets ────────────────────────────────────────────────
+test2014/
+PIE-Bench_v1/
+PIE-Bench*/
+
+# ─── Archivos comprimidos ─────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ─── Variables de entorno ─────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ─── Imágenes generadas (outputs del modelo) ──────────────────
+# Raíz del proyecto
+*.jpeg
+*.jpg
+*.png
+# Excepción: imágenes de referencia en assets/images/ (inputs para demos)
+!assets/images/*.jpg
+!assets/images/*.jpeg
+!assets/images/*.png
+!assets/teaser.png
+
+# ─── Checkpoints / pesos / tensores ──────────────────────────
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# ─── Cache de Python ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ─── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Entornos virtuales ───────────────────────────────────────
+fastedit_gpu_env/
+fastedit_gpu_310/
+venv/
+.venv/
+env/
+
+# ─── Claude / IDE ─────────────────────────────────────────────
+.claude/
+.idea/
+.vscode/
+*.swp
+*~
+
+# ─── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+wandb/
+runs/
